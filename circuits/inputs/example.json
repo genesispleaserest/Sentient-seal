@@ -1,0 +1,7 @@
+{
+  "amount": "950000",
+  "quotePrice": "100000",
+  "execPrice": "100300",
+  "maxAmount": "1000000",
+  "maxSlippageBps": "50"
+}

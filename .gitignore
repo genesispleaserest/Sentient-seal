@@ -1,0 +1,17 @@
+# Node / workspace
+node_modules/
+pnpm-debug.log*
+.env
+.DS_Store
+
+# Build outputs (reproducible locally)
+**/dist/
+contracts/out/
+circuits/build/
+circuits/*.ptau
+
+# IDE
+.vscode/
+.idea/
+*.iml
+

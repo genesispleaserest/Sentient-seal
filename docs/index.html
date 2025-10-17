@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sentient Seal – Web Demo (Offline)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Sentient Seal – Web Demo (Offline)</h1>
+      <p class="subtitle">Try policy‑checked trades in your browser. No wallet or network needed.</p>
+
+      <section class="card">
+        <h2>Policy</h2>
+        <div class="row">
+          <label>Max Amount</label>
+          <input id="maxAmount" type="number" min="0" step="1" value="1000000" />
+        </div>
+        <div class="row">
+          <label>Max Slippage (bps)</label>
+          <input id="maxSlippageBps" type="number" min="0" max="10000" step="1" value="50" />
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Trade</h2>
+        <div class="row">
+          <label>Symbol</label>
+          <input id="symbol" type="text" value="ETH/USDC" />
+        </div>
+        <div class="row">
+          <label>Amount</label>
+          <input id="amount" type="number" min="0" step="1" value="950000" />
+        </div>
+        <div class="row">
+          <label>Quote Price</label>
+          <input id="quotePrice" type="number" min="0" step="1" value="100000" />
+        </div>
+        <div class="row">
+          <label>Exec Price</label>
+          <input id="execPrice" type="number" min="0" step="1" value="100300" />
+        </div>
+
+        <div class="actions">
+          <button id="btnPass">Run Compliant Trade</button>
+          <button id="btnFail" class="secondary">Run Non‑Compliant Trade</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Result</h2>
+        <pre id="output" class="output">Waiting…</pre>
+      </section>
+
+      <footer>
+        <p>
+          This demo uses the same policy logic as the offline script, without ZK proving.
+          For on‑chain attestations, run the repo locally.
+        </p>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+  </html>

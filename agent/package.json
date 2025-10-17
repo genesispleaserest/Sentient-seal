@@ -1,0 +1,27 @@
+{
+    "name":  "@zk-agent-actions/agent",
+    "version":  "0.0.0",
+    "type":  "module",
+    "private":  true,
+    "main":  "dist/index.js",
+    "types":  "dist/index.d.ts",
+  "scripts":  {
+                    "build":  "tsc -p tsconfig.build.json",
+                    "clean":  "node --loader ts-node/esm scripts/clean.ts",
+                    "lint":  "tsc --noEmit -p tsconfig.build.json",
+                    "test":  "vitest",
+                    "test:node": "pnpm run build && node --test tests/*.node.test.js"
+                },
+    "dependencies":  {
+                         "circomlibjs":  "^0.1.7",
+                         "ethers":  "^6.0.0",
+                         "snarkjs":  "^0.7.4",
+                         "viem":  "^2.0.0",
+                         "zod":  "^3.22.0"
+                     },
+    "devDependencies":  {
+                            "ts-node":  "^10.9.1",
+                            "typescript":  "^5.4.0",
+                            "vitest":  "^1.5.0"
+                        }
+}

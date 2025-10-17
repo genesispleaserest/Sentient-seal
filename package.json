@@ -1,0 +1,35 @@
+{
+    "name": "zk-agent-actions",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "workspaces": [
+        "circuits",
+        "contracts",
+        "agent",
+        "scripts"
+    ],
+    "scripts": {
+        "build": "pnpm -r run build",
+        "test": "pnpm -r run test",
+        "clean": "pnpm -r run clean",
+        "lint": "pnpm -r run lint",
+        "circuits:build": "pnpm --filter circuits run ptau && pnpm --filter circuits run compile && pnpm --filter circuits run setup && pnpm --filter circuits run verifier",
+        "contracts:deploy": "pnpm --filter contracts run deploy",
+        "e2e": "pnpm exec ts-node --esm scripts/e2e.ts"
+    },
+    "dependencies": {
+        "circomlibjs": "^0.1.7",
+        "ethers": "^6.0.0",
+        "snarkjs": "^0.7.4",
+        "viem": "^2.0.0",
+        "zod": "^3.22.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "circomlib": "^2.0.5",
+        "ts-node": "^10.9.1",
+        "typescript": "^5.4.0",
+        "vitest": "^1.5.0"
+    }
+}

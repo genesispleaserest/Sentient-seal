@@ -1,0 +1,18 @@
+{
+  "name": "@zk-agent-actions/scripts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "e2e": "node --loader ts-node/esm e2e.ts",
+    "offline": "node --loader ts-node/esm offline-demo.ts",
+    "offline:js": "node offline-demo.js"
+  },
+  "dependencies": {
+    "snarkjs": "^0.7.4"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.4.0"
+  }
+}

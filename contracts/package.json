@@ -1,0 +1,13 @@
+{
+  "name": "@zk-agent-actions/contracts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "forge script script/Deploy.s.sol --broadcast --rpc-url http://127.0.0.1:8545"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.4.0"
+  }
+}

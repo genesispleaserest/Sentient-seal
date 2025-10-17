@@ -1,0 +1,22 @@
+{
+  "name": "@zk-agent-actions/circuits",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node --loader ts-node/esm build.ts",
+    "ptau": "snarkjs powersoftau new bn128 12 pot12_0000.ptau && snarkjs powersoftau contribute pot12_0000.ptau pot12_final.ptau -e=\"demo\"",
+    "compile": "circom TradeCompliance.circom --r1cs --wasm --output build -l ../node_modules",
+    "setup": "snarkjs groth16 setup build/TradeCompliance.r1cs pot12_final.ptau build/TradeCompliance.zkey && snarkjs zkey export verificationkey build/TradeCompliance.zkey build/verification_key.json",
+    "verifier": "snarkjs zkey export solidityverifier build/TradeCompliance.zkey build/TradeCompliance.verifier.sol"
+  },
+  "dependencies": {
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.4"
+  },
+  "devDependencies": {
+    "circomlib": "^2.0.5",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.4.0"
+  }
+}
